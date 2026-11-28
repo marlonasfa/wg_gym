@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "5049405223",
+    "project_id": "world-gym-22615",
+    "storage_bucket": "world-gym-22615.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:5049405223:android:f441ce78ff6ee2a96ca302",
+        "android_client_info": {
+          "package_name": "com.wggym.wg_gym"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDRrfhxDhGMK1VbB-3IVBHGxZaajaM9l8s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
